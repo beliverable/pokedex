@@ -1,0 +1,28 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+pokedex > 
+Welcome to the Pokedex!
+Usage:
+
+help: Displays a help message
+exit: Exit the Pokedex
+map: Get the next page of locations
+mapb: Get the previous page of locations
+explore <location name>: Explore the location
+catch <pokemon_name>: Attempt to catch a pokemon
+inspect <pokemon_name>: Inspecting a pokemon
+pokedex: Show all catched pokemons
+
+pokedex > Throwing a Pokeball at pidgey...
+pidgey was caught!
+You may now inspect it with the inspect command.
+pokedex > Throwing a Pokeball at caterpie...
+caterpie was caught!
+You may now inspect it with the inspect command.
+pokedex > 
+Your Pokedex:
+ - pidgey
+ - caterpie
+pokedex > Closing the Pokedex... Goodbye!
